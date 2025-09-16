@@ -1,0 +1,14 @@
+// Exemplo simples: mensagem no console
+console.log("🍕 Site da L e R Pizzaria carregado com sucesso!");
+
+// Aqui você pode futuramente adicionar interatividade
+// Exemplo: alerta ao clicar no WhatsApp
+const linkZap = document.querySelector('#contato a[href*="wa.me"]');
+if (linkZap) {
+  linkZap.addEventListener("click", () => {
+    alert("Abrindo WhatsApp para falar com a L e R Pizzaria...");
+  });
+}
+
+
+
